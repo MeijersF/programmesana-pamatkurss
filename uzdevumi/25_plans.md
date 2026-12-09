@@ -1,29 +1,23 @@
 ## Ievade
-1. speletaja_vards = int(input("Ievadi savu vārdu: "))
-2. speletaja_gads = int(input("Ievadi dzimšanas gadu: "))
-3. izveletais_gads  = int(input("Kurš gads tev interesē?: "))
+1. speletaja_vards = int(input("Ievadi savu vārdu: ")) # pajautā varoņa vārdu
+2. leksanas_speks = int(input("Ievadi lekšanas spēku: ")) # pajautā varoņa lekšanas spēku (vesels skaitlis)
+3. laimes_atspere  = int(input("Kāda ir Laimes Atsperes veiksme?: ")) # pajautā "Laimes Atsperes" koeficientu (veiksmes koeficients) (daļskaitlis)
 
 ## Apstrāde
-4. rezultats = (izveletais_gads - speleteja_gads)
+4. pamata_punkti = (leksanas_speks ** 2)  # Izrēķināt pamata punktus: spēks kvadrātā.
+5. punkti = (pamata_punkti * laimes_atspere) # Izrēķināt punktus: pamata punkti reiz veiksme.
+6. Izrēķināt mākoņus: cik pilnu desmitu ir pamata punktos.
+7. Izrēķināt atlikumu: cik pamata punktu paliek pāri.
 
 ## Izvade
-5. print(f"Sveicināts gadu aprēķinā! Ievadi gadaskaitli, un uzzini cik tev būs gadi!")
-6. print(f"tev {izveletais_gads} būs {rezultats} gadi!")
+ print(f"Sveicināts gadu aprēķinā! Ievadi gadaskaitli, un uzzini cik tev būs gadi!")
+print(f"tev {izveletais_gads} būs {rezultats} gadi!")
 
 
 | Mainīgā vārds | Datu tips | Ko glabā |
 | :--- | :---: | ---: |
-|speletaja_vards|Str|vārdu|
-|izveletais_gads|Int|Izvēlēto gadu|
-|speleteja_gads|Int|dzimšanas gadu|
-|rezultats|Float|rezultātu|
+|x|y|z|q|
+|x|y|z|q|
+|x|y|z|q|
+|x|y|z|q|
 
-rezultats = (input4 - input2)
-
-no input nāk spēlētaja vecums, gads un izvēlētais gads, tiek aprēķināts rezultāts.
-
-rez. rēķinot ar galvu:
-s.g. - 2009
-i.g. - 2027
-s.v. - 17
-rezultats = (2027 - 2009)=18
